@@ -58,7 +58,7 @@ prometheus-client==0.26.0
 structlog==26.1.0
 
 # Cloud storage (imported directly by lakehouse data_storage)
-boto3==1.43.67
+boto3==1.43.78
 
 # Data formats
 pyarrow==25.0.0
