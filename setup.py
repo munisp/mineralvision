@@ -29,7 +29,7 @@ setup(
         "PyJWT==2.13.0",
         "bcrypt==5.0.0",
         "numpy==2.5.1",
-        "pandas==2.3.3",
+        "pandas==3.0.5",
         "scipy==1.18.0",
         "scikit-learn==1.9.0",
         "httpx==0.28.1",
