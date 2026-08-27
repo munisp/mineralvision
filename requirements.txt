@@ -88,4 +88,4 @@ geoalchemy2==0.20.0
 # Hard requirement for AES-256-GCM encryption of culturally sensitive
 # indigenous knowledge (advanced_indigenous). Without it, encryption paths
 # raise RuntimeError instead of silently degrading to XOR.
-cryptography>=42.0.0
+cryptography>=50.0.0
